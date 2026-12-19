@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "date": "2026-12-20",
-  "apk": "https://github.com/abdalrahmanbussiness-design/masareef-releases/releases/download/v1.0.2/masareef-1.0.2.apk",
-  "sha256": "47c71aee022560982ef8202b9d1224f10b40c1158452ee90d17815ce2231e617",
+  "apk": "https://github.com/abdalrahmanbussiness-design/masareef-releases/releases/download/v1.0.3/masareef-1.0.3.apk",
+  "sha256": "fba786991ba1cb359231b957bce1d13c1a2567c711746f62ba896f0a3231b9c7",
   "notes": "«مصاريفي»: حسابات كاش ومحفظة وإنستاباي بأرصدة، تسجيل مصروف أو دخل في ثانيتين مع التصنيفات، ميزانية شهرية وفاضل كام، تقرير الشهر بالتصنيفات، تصدير CSV، قفل PIN اختياري، ومظهر داكن أو فاتح. كل البيانات على الموبايل."
 }
