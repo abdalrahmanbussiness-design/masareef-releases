@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "date": "2026-12-20",
+  "apk": "https://github.com/abdalrahmanbussiness-design/masareef-releases/releases/download/v1.0/masareef-1.0.apk",
+  "sha256": "d7bb300d9fe88f4de4bf5ee1cf890f8cc45b61eefdd4318c2850d0c768ae5b4c",
+  "notes": "أول نسخة من «مصاريفي»: حسابات كاش ومحفظة وإنستاباي بأرصدة، تسجيل مصروف أو دخل في ثانيتين مع التصنيفات، ميزانية شهرية وفاضل كام، تقرير الشهر بالتصنيفات، تصدير CSV، قفل PIN اختياري، ومظهر داكن أو فاتح. كل البيانات على الموبايل."
+}
